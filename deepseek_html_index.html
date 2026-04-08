@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>肖淇予 · 产品实习个人介绍</title>
+    <!-- 使用 Nunito 和 Inter 字体，干净现代 -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (免费图标库) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f4f7fc;
+            font-family: 'Inter', sans-serif;
+            color: #1e2a3e;
+            line-height: 1.5;
+            padding: 2rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 2rem;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+
+        /* 头部区域 - 产品感渐变 */
+        .hero {
+            background: linear-gradient(135deg, #0B2B40 0%, #1A4A5F 100%);
+            padding: 2.5rem 2rem;
+            color: white;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .hero-text h1 {
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.3rem;
+            font-family: 'Nunito', sans-serif;
+        }
+
+        .hero-text .subhead {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 1rem;
+            font-weight: 400;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .badge-product {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(4px);
+            padding: 0.25rem 0.9rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .contact-info {
+            background: rgba(255,255,255,0.12);
+            border-radius: 24px;
+            padding: 0.8rem 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            font-size: 0.9rem;
+            backdrop-filter: blur(2px);
+        }
+
+        .contact-info a, .contact-info span {
+            color: white;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 500;
+        }
+
+        .contact-info i {
+            width: 1.25rem;
+        }
+
+        /* 主体内边距 */
+        .main-content {
+            padding: 2rem 2rem 2.5rem;
+        }
+
+        /* 通用卡片样式 & 模块间距 */
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #0B2B40;
+            border-left: 5px solid #2c7da0;
+            padding-left: 1rem;
+            margin-bottom: 1.25rem;
+            font-family: 'Nunito', sans-serif;
+        }
+
+        .grid-2col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .exp-card, .project-card, .edu-card {
+            background: #fefefe;
+            border: 1px solid #e2edf2;
+            border-radius: 1.25rem;
+            padding: 1.2rem 1.4rem;
+            transition: all 0.2s ease;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+        }
+
+        .exp-card:hover, .project-card:hover {
+            border-color: #bdd9e4;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+            transform: translateY(-2px);
+        }
+
+        .exp-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.6rem;
+        }
+
+        .exp-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #1e4a62;
+        }
+
+        .exp-company {
+            font-weight: 600;
+            color: #2c7da0;
+        }
+
+        .exp-date {
+            font-size: 0.75rem;
+            color: #6c8a9b;
+            background: #eef3f7;
+            padding: 0.2rem 0.7rem;
+            border-radius: 20px;
+        }
+
+        .exp-list {
+            margin-top: 0.8rem;
+            padding-left: 1.2rem;
+        }
+
+        .exp-list li {
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            color: #2c3f4f;
+        }
+
+        .tag-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.8rem;
+        }
+
+        .skill-tag {
+            background: #e7f0f5;
+            color: #1a5d7a;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+
+        .honor-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            margin-top: 0.5rem;
+        }
+
+        .honor-item {
+            background: #f1f6f9;
+            border-radius: 30px;
+            padding: 0.3rem 1rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #1e4a62;
+        }
+
+        .role-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 1rem;
+            margin-top: 0.6rem;
+        }
+
+        .role-badge {
+            background: #eef2fa;
+            padding: 0.2rem 0.9rem;
+            border-radius: 24px;
+            font-size: 0.8rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        hr {
+            margin: 1rem 0;
+            border: 0;
+            height: 1px;
+            background: linear-gradient(to right, #cbdde6, transparent);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #7f9aab;
+            padding-top: 1rem;
+            border-top: 1px solid #e2edf2;
+            margin-top: 1rem;
+        }
+
+        @media (max-width: 680px) {
+            body {
+                padding: 1rem;
+            }
+            .hero {
+                padding: 1.5rem;
+            }
+            .hero-text h1 {
+                font-size: 1.9rem;
+            }
+            .main-content {
+                padding: 1.5rem;
+            }
+            .contact-info {
+                flex-direction: column;
+                gap: 0.6rem;
+                background: rgba(0,0,0,0.2);
+            }
+        }
+
+        .highlight {
+            background: #eef4fc;
+            border-left: 4px solid #2c7da0;
+            padding: 0.8rem 1.2rem;
+            border-radius: 1rem;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        i.icon-mr {
+            margin-right: 6px;
+            width: 1.2rem;
+            color: #2c7da0;
+        }
+
+        .product-mind {
+            display: inline-block;
+            background: #fff2df;
+            color: #b85c00;
+            border-radius: 30px;
+            padding: 0.2rem 1rem;
+            font-size: 0.7rem;
+            font-weight: 600;
+            margin-left: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>肖淇予 <span style="font-weight: 500; font-size: 1.4rem;">@追求极致体验的产品预备役</span></h1>
+                <div class="subhead">
+                    <span>🏆 23级 · 四川外国语大学</span>
+                    <span class="badge-product"><i class="fas fa-lightbulb"></i> 产品实习 · 用户洞察 · 数据驱动</span>
+                </div>
+                <div class="contact-info">
+                    <span><i class="fas fa-envelope"></i> 1378358048@qq.com</span>
+                    <span><i class="fas fa-phone-alt"></i> 15178734456</span>
+                    <span><i class="fas fa-calendar-alt"></i> 2005.03.01</span>
+                    <span><i class="fas fa-map-marker-alt"></i> 重庆 · 川外</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <!-- 产品向自我介绍短句：突出产品思维 -->
+        <div class="highlight">
+            <i class="fas fa-chart-line icon-mr"></i> 市场营销专业背景 + 新媒体/校园项目实战，擅长从数据中挖掘用户需求，推动跨团队协作落地。具备竞品分析、活动策划全链路经验，期待在产品实习中打磨以用户为中心的产品方案。
+        </div>
+
+        <!-- 实习经历 section —— 着重产品相关能力 -->
+        <section>
+            <div class="section-title">
+                <i class="fas fa-briefcase"></i> 实习经历 · 产品思维实践
+            </div>
+            <div class="grid-2col">
+                <!-- 川外语培剑桥英语 - 新媒体运营 -->
+                <div class="exp-card">
+                    <div class="exp-header">
+                        <span class="exp-title">新媒体运营 · 产品内容优化</span>
+                        <span class="exp-date">2025.07 - 至今</span>
+                    </div>
+                    <div class="exp-company">四川外国语大学 · 川外语培剑桥英语</div>
+                    <ul class="exp-list">
+                        <li>📊 <strong>数据驱动策略</strong>：周期性整理推广数据与用户反馈，输出分析报告并调整内容选题方向，带动内容互动率提升。</li>
+                        <li>🎯 <strong>活动项目支持</strong>：协助完成创意活动策划与现场执行，关注行业竞品动态，输出调研分析支持决策。</li>
+                        <li>📦 <strong>物料与资源管理</strong>：配合市场项目组进行物料统筹，优化仓库流程，提升资源流转效率。</li>
+                        <li>✍️ <strong>内容矩阵运营</strong>：带领内容团队进行选题规划、素材采集，优化内容策略，增强品牌影响力与用户粘性。</li>
+                    </ul>
+                    <div class="tag-group">
+                        <span class="skill-tag">用户调研</span>
+                        <span class="skill-tag">数据复盘</span>
+                        <span class="skill-tag">内容策略</span>
+                    </div>
+                </div>
+
+                <!-- 高顿/新东方/新航道 校园大使 -->
+                <div class="exp-card">
+                    <div class="exp-header">
+                        <span class="exp-title">校园大使 · 增长与转化</span>
+                        <span class="exp-date">2025.01 - 2025.09</span>
+                    </div>
+                    <div class="exp-company">高顿教育 / 新东方 / 新航道</div>
+                    <ul class="exp-list">
+                        <li>🚀 <strong>全链路活动策划</strong>：从宣传、落地到转化，独立策划并执行校园推广活动，覆盖重庆多所高校，累计触达数千人。</li>
+                        <li>💡 <strong>用户转化实践</strong>：通过精准互动与话题运营，成功推动2名同学转化为付费用户，验证活动ROI。</li>
+                        <li>🤝 <strong>跨部门协作</strong>：协助市场部对接合作方、线下搭建执行，深度参与营销活动全流程，积累商务沟通经验。</li>
+                        <li>📈 <strong>数据整理分析</strong>：协助完成信息收集及效果复盘，输出活动结案报告，为后续策略提供参考。</li>
+                    </ul>
+                    <div class="tag-group">
+                        <span class="skill-tag">活动运营</span>
+                        <span class="skill-tag">用户转化</span>
+                        <span class="skill-tag">跨部门协作</span>
+                    </div>
+                </div>
+
+                <!-- 重庆市中旅集团 年会总策划 - 项目管理能力-->
+                <div class="exp-card">
+                    <div class="exp-header">
+                        <span class="exp-title">年会总策划 · 项目统筹</span>
+                        <span class="exp-date">2025.01 - 2025.02</span>
+                    </div>
+                    <div class="exp-company">重庆市中国旅行社（集团）有限公司</div>
+                    <ul class="exp-list">
+                        <li>🎤 <strong>全案策划与落地</strong>：独立负责年会整体流程设计、主持稿撰写及多方代表对接，活动满意度达100%。</li>
+                        <li>⏱️ <strong>风险控制与执行</strong>：严密时间线管理，确保活动当天零差错，展现出优秀的项目统筹与抗压能力。</li>
+                        <li>📋 <strong>沟通协调力</strong>：与内部各部门及外部公司代表高效协作，打磨细节体验，体现产品经理式owner意识。</li>
+                    </ul>
+                    <div class="tag-group">
+                        <span class="skill-tag">项目管理</span>
+                        <span class="skill-tag">跨团队沟通</span>
+                        <span class="skill-tag">体验设计</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 项目经历 - 重点突出商业洞察与产品设计 -->
+        <section>
+            <div class="section-title">
+                <i class="fas fa-rocket"></i> 核心项目 · 从0到1产品探索
+            </div>
+            <div class="project-card" style="margin-bottom: 0.5rem;">
+                <div class="exp-header">
+                    <span class="exp-title">📌 语桥连渝项目 · 总负责人</span>
+                    <span class="exp-date">2025.02 - 至今</span>
+                </div>
+                <div style="margin-bottom: 0.5rem;"><span class="exp-company">商业模式设计 · 资源整合型产品</span></div>
+                <ul class="exp-list">
+                    <li>🔍 <strong>市场调研与产品定义</strong>：独立完成重庆高校外语专业资源与旅行社需求的匹配分析，设计“高校人才库+旅行服务”业务模式，确立项目定位。</li>
+                    <li>🤝 <strong>商务洽谈与合作落地</strong>：成功与重庆市优途国际旅行社有限公司达成长期合作，推动学生推荐与行程陪同落地，实现资源变现闭环。</li>
+                    <li>📊 <strong>数据驱动迭代</strong>：监控各平台账号数据，定期输出总结报告，依据用户反馈调整运营策略，提升匹配效率。</li>
+                    <li>🏗️ <strong>全周期项目管理</strong>：独立统筹团队搭建、进度监控、资源协调及跨部门推进，完善流程机制，确保项目健康运转。</li>
+                </ul>
+                <div class="tag-group">
+                    <span class="skill-tag">商业分析</span>
+                    <span class="skill-tag">产品设计</span>
+                    <span class="skill-tag">商务BD</span>
+                    <span class="skill-tag">项目管理</span>
+                </div>
+                <div class="product-mind"><i class="fas fa-brain"></i> 产品owner意识 · 从需求挖掘到落地</div>
+            </div>
+        </section>
+
+        <!-- 在校经历 & 领导力 + 比赛荣誉 -->
+        <div class="grid-2col" style="margin-bottom: 1.5rem;">
+            <div>
+                <div class="section-title" style="margin-bottom: 1rem;">
+                    <i class="fas fa-users"></i> 在校担当 · 领导力
+                </div>
+                <div style="background: #fafdfe; border-radius: 1.25rem; padding: 1rem 1.2rem; border: 1px solid #e2edf2;">
+                    <div class="role-list">
+                        <span class="role-badge"><i class="fas fa-user-graduate"></i> 团支书 (2023.11-2025.9)</span>
+                        <span class="role-badge"><i class="fas fa-chalkboard-user"></i> 学习委员 (2025.9-2027.7)</span>
+                        <span class="role-badge"><i class="fas fa-crown"></i> 班级班长 (2024.9-2025.9)</span>
+                        <span class="role-badge"><i class="fas fa-music"></i> 吉他协会社长 (2024.9-2025.9)</span>
+                    </div>
+                    <p style="font-size: 0.85rem; margin-top: 12px; color: #2e5b73;"><i class="fas fa-flag-checkered"></i> 体育课/现当代文学/综合英语课程代表 · 善于沟通协作，多次组织院级活动，锻炼产品必备的跨团队推动力。</p>
+                </div>
+            </div>
+            <div>
+                <div class="section-title" style="margin-bottom: 1rem;">
+                    <i class="fas fa-trophy"></i> 高光赛事
+                </div>
+                <div style="background: #fafdfe; border-radius: 1.25rem; padding: 1rem 1.2rem; border: 1px solid #e2edf2;">
+                    <div class="honor-list">
+                        <span class="honor-item">🏅 中国国际大学生创新大赛(2025) 校赛优秀奖</span>
+                        <span class="honor-item">🥉 大学生新文科实践创新大赛 校赛铜奖</span>
+                        <span class="honor-item">🥇 重庆市电子商务“创新、创意及创业”精英挑战赛 市赛一等奖</span>
+                    </div>
+                    <p style="font-size: 0.85rem; margin-top: 12px; color:#2e5b73;"><i class="fas fa-lightbulb"></i> 多项比赛中担任队长/核心角色，锤炼创新思维与商业模型构建能力，契合产品岗位从0到1的探索精神。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 技能情况 + 产品工具栈 -->
+        <section>
+            <div class="section-title">
+                <i class="fas fa-code"></i> 产品技能栈 · 工具能力
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 0.5rem;">
+                <div style="background: #f8fafc; border-radius: 1rem; padding: 1rem; flex: 1; min-width: 200px;">
+                    <p><strong><i class="fas fa-paintbrush"></i> 设计/排版</strong></p>
+                    <div class="tag-group">
+                        <span class="skill-tag">PS 精通 (海报/封面)</span>
+                        <span class="skill-tag">秀米 公众号排版</span>
+                        <span class="skill-tag">剪映/快剪辑 视频剪辑</span>
+                    </div>
+                </div>
+                <div style="background: #f8fafc; border-radius: 1rem; padding: 1rem; flex: 1; min-width: 200px;">
+                    <p><strong><i class="fas fa-chart-simple"></i> 数据分析 & 办公</strong></p>
+                    <div class="tag-group">
+                        <span class="skill-tag">Excel 数据透视/分析</span>
+                        <span class="skill-tag">PPT 结构化表达</span>
+                        <span class="skill-tag">Word 专业报告</span>
+                        <span class="skill-tag">基础SQL / 数据敏感度</span>
+                    </div>
+                </div>
+                <div style="background: #f8fafc; border-radius: 1rem; padding: 1rem; flex: 1; min-width: 200px;">
+                    <p><strong><i class="fas fa-users-viewfinder"></i> 产品思维</strong></p>
+                    <div class="tag-group">
+                        <span class="skill-tag">竞品分析</span>
+                        <span class="skill-tag">用户旅程地图</span>
+                        <span class="skill-tag">PRD文档撰写</span>
+                        <span class="skill-tag">A/B测试认知</span>
+                    </div>
+                </div>
+            </div>
+            <div class="highlight" style="background: #f0f6fa; margin-top: 0.8rem;">
+                <i class="fas fa-heart" style="color:#2c7da0;"></i> 对用户体验有执念，擅长用PS和排版工具输出高保真原型示意，善于从数据中挖掘增长点。快速学习能力，能够胜任产品助理/实习生岗位，渴望在实战中打磨产品感。
+            </div>
+        </section>
+
+        <!-- 一句话愿景 -->
+        <footer>
+            <i class="fas fa-compass"></i> 保持好奇 · 逻辑驱动 · 创造价值  |  开放产品实习机会，期待与团队共同打造有温度的产品体验
+            <br>© 2025 肖淇予 · 产品实习个人档案
+        </footer>
+    </div>
+</div>
+</body>
+</html>
